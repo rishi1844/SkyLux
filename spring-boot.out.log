@@ -1,0 +1,1315 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.airline:airline >-------------------------
+[INFO] Building airline 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.5:run (default-cli) > test-compile @ airline >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ airline ---
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ airline ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ airline ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ airline ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.0.5:run (default-cli) < test-compile @ airline <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.5:run (default-cli) @ airline ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.5)
+
+2026-04-06T16:14:39.012+05:30  INFO 12640 --- [airline] [           main] com.airline.AirlineApplication           : Starting AirlineApplication using Java 21.0.4 with PID 12640 (D:\java_workspace\airline\target\classes started by Lanovo in D:\java_workspace\airline)
+2026-04-06T16:14:39.018+05:30  INFO 12640 --- [airline] [           main] com.airline.AirlineApplication           : No active profile set, falling back to 1 default profile: "mysql"
+2026-04-06T16:14:39.020+05:30 DEBUG 12640 --- [airline] [           main] o.s.boot.SpringApplication               : Loading source class com.airline.AirlineApplication
+2026-04-06T16:14:39.067+05:30 DEBUG 12640 --- [airline] [           main] ConfigServletWebServerApplicationContext : Refreshing org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@2b76ff4e
+2026-04-06T16:14:39.765+05:30 DEBUG 12640 --- [airline] [           main] o.s.b.a.AutoConfigurationPackages        : @EnableAutoConfiguration was declared on a class in the package 'com.airline'. Automatic @Repository and @Entity scanning is enabled.
+2026-04-06T16:14:40.327+05:30 DEBUG 12640 --- [airline] [           main] o.s.b.t.s.TomcatServletWebServerFactory  : Code archive: C:\Users\Lanovo\.m2\repository\org\springframework\boot\spring-boot-web-server\4.0.5\spring-boot-web-server-4.0.5.jar
+2026-04-06T16:14:40.328+05:30 DEBUG 12640 --- [airline] [           main] o.s.b.t.s.TomcatServletWebServerFactory  : Code archive: C:\Users\Lanovo\.m2\repository\org\springframework\boot\spring-boot-web-server\4.0.5\spring-boot-web-server-4.0.5.jar
+2026-04-06T16:14:40.329+05:30 DEBUG 12640 --- [airline] [           main] o.s.b.t.s.TomcatServletWebServerFactory  : None of the document roots [src/main/webapp, public, static] point to a directory and will be ignored.
+2026-04-06T16:14:40.368+05:30  INFO 12640 --- [airline] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-06T16:14:40.438+05:30 DEBUG 12640 --- [airline] [           main] b.w.c.s.WebApplicationContextInitializer : Published root WebApplicationContext as ServletContext attribute with name [org.springframework.web.context.WebApplicationContext.ROOT]
+2026-04-06T16:14:40.448+05:30  INFO 12640 --- [airline] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1371 ms
+2026-04-06T16:14:41.444+05:30  WARN 12640 --- [airline] [           main] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-04-06T16:14:41.451+05:30  WARN 12640 --- [airline] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-06T16:14:47.306+05:30 DEBUG 12640 --- [airline] [           main] o.s.b.w.s.ServletContextInitializerBeans : Mapping filters: springSecurityFilterChain urls=[/*] order=-100, characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105, jwtAuthenticationFilter urls=[/*] order=2147483647
+2026-04-06T16:14:47.309+05:30 DEBUG 12640 --- [airline] [           main] o.s.b.w.s.ServletContextInitializerBeans : Mapping servlets: dispatcherServlet urls=[/]
+2026-04-06T16:14:47.370+05:30 DEBUG 12640 --- [airline] [           main] o.s.b.s.f.OrderedRequestContextFilter    : Filter 'requestContextFilter' configured for use
+2026-04-06T16:14:47.376+05:30 DEBUG 12640 --- [airline] [           main] o.s.b.s.f.OrderedCharacterEncodingFilter : Filter 'characterEncodingFilter' configured for use
+2026-04-06T16:14:47.377+05:30 DEBUG 12640 --- [airline] [           main] .DelegatingFilterProxyRegistrationBean$1 : Filter 'springSecurityFilterChain' configured for use
+2026-04-06T16:14:47.378+05:30 DEBUG 12640 --- [airline] [           main] o.s.b.s.filter.OrderedFormContentFilter  : Filter 'formContentFilter' configured for use
+2026-04-06T16:14:49.020+05:30  WARN 12640 --- [airline] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-06T16:14:49.148+05:30  WARN 12640 --- [airline] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-04-06T16:14:49.479+05:30 DEBUG 12640 --- [airline] [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : 21 mappings in 'requestMappingHandlerMapping'
+2026-04-06T16:14:49.528+05:30 DEBUG 12640 --- [airline] [           main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-04-06T16:14:49.724+05:30 DEBUG 12640 --- [airline] [           main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-04-06T16:14:49.806+05:30 DEBUG 12640 --- [airline] [           main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-04-06T16:14:49.993+05:30  INFO 12640 --- [airline] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-06T16:14:50.004+05:30 DEBUG 12640 --- [airline] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+
+============================
+CONDITIONS EVALUATION REPORT
+============================
+
+
+Positive matches:
+-----------------
+
+   AopAutoConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.aop.auto=true) matched (OnPropertyCondition)
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration matched:
+      - @ConditionalOnClass found required class 'org.aspectj.weaver.Advice' (OnClassCondition)
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration.CglibAutoProxyConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=true) matched (OnPropertyCondition)
+
+   ApplicationAvailabilityAutoConfiguration#applicationAvailability matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.availability.ApplicationAvailability; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataJpaRepositoriesAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.data.jpa.repository.JpaRepository' (OnClassCondition)
+      - @ConditionalOnBooleanProperty (spring.data.jpa.repositories.enabled=true) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: javax.sql.DataSource; SearchStrategy: all) found bean 'dataSource'; @ConditionalOnMissingBean (types: org.springframework.data.jpa.repository.support.JpaRepositoryFactoryBean,org.springframework.data.jpa.repository.config.JpaRepositoryConfigExtension; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseType' (OnClassCondition)
+      - @ConditionalOnMissingBean (types: io.r2dbc.spi.ConnectionFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration.PooledDataSourceConfiguration matched:
+      - AnyNestedCondition 1 matched 1 did not; NestedCondition on DataSourceAutoConfiguration.PooledDataSourceCondition.PooledDataSourceAvailable PooledDataSource found supported DataSource; NestedCondition on DataSourceAutoConfiguration.PooledDataSourceCondition.ExplicitType @ConditionalOnProperty (spring.datasource.type) did not find property 'spring.datasource.type' (DataSourceAutoConfiguration.PooledDataSourceCondition)
+      - @ConditionalOnMissingBean (types: javax.sql.DataSource,javax.sql.XADataSource; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration.PooledDataSourceConfiguration#jdbcConnectionDetails matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.jdbc.autoconfigure.JdbcConnectionDetails; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceConfiguration.Hikari matched:
+      - @ConditionalOnClass found required class 'com.zaxxer.hikari.HikariDataSource' (OnClassCondition)
+      - @ConditionalOnProperty (spring.datasource.type=com.zaxxer.hikari.HikariDataSource) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: javax.sql.DataSource; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceInitializationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.jdbc.datasource.init.DatabasePopulator' (OnClassCondition)
+      - SQL InitializationDatabase Initialization default value is EMBEDDED (OnSqlInitializationCondition)
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource'; @ConditionalOnMissingBean (types: org.springframework.boot.sql.autoconfigure.init.ApplicationScriptDatabaseInitializer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.HikariPoolDataSourceMetadataProviderConfiguration matched:
+      - @ConditionalOnClass found required class 'com.zaxxer.hikari.HikariDataSource' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.core.JdbcTemplate', 'org.springframework.transaction.TransactionManager' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfiguration.JdbcTransactionManagerConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   DataWebAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.data.web.PageableHandlerMethodArgumentResolver', 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.PageableHandlerMethodArgumentResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataWebAutoConfiguration#pageableCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.PageableHandlerMethodArgumentResolverCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataWebAutoConfiguration#sortCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.SortHandlerMethodArgumentResolverCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataWebAutoConfiguration#springDataWebSettings matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.SpringDataWebSettings; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DispatcherServletAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.servlet.DispatcherServlet' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.servlet.ServletRegistration' (OnClassCondition)
+      - Default DispatcherServlet did not find dispatcher servlet beans (DispatcherServletAutoConfiguration.DefaultDispatcherServletCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletRegistrationConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.servlet.ServletRegistration' (OnClassCondition)
+      - DispatcherServlet Registration did not find servlet registration bean (DispatcherServletAutoConfiguration.DispatcherServletRegistrationCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletRegistrationConfiguration#dispatcherServletRegistration matched:
+      - @ConditionalOnBean (names: dispatcherServlet types: org.springframework.web.servlet.DispatcherServlet; SearchStrategy: all) found bean 'dispatcherServlet' (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.servlet.DispatcherServlet' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   ErrorMvcAutoConfiguration#basicErrorController matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.webmvc.error.ErrorController; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration#errorAttributes matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.webmvc.error.ErrorAttributes; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.DefaultErrorViewResolverConfiguration#conventionErrorViewResolver matched:
+      - @ConditionalOnBean (types: org.springframework.web.servlet.DispatcherServlet; SearchStrategy: all) found bean 'dispatcherServlet'; @ConditionalOnMissingBean (types: org.springframework.boot.webmvc.autoconfigure.error.ErrorViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.web.error.whitelabel.enabled=true) matched (OnPropertyCondition)
+      - ErrorTemplate Missing did not find error template view (ErrorMvcAutoConfiguration.ErrorTemplateMissingCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration#beanNameViewResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.BeanNameViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration#defaultErrorView matched:
+      - @ConditionalOnMissingBean (names: error; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HibernateJpaAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean', 'jakarta.persistence.EntityManager', 'org.hibernate.engine.spi.SessionImplementor' (OnClassCondition)
+
+   HibernateJpaConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   HttpEncodingAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.filter.CharacterEncodingFilter' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnBooleanProperty (spring.servlet.encoding.enabled=true) matched (OnPropertyCondition)
+
+   HttpEncodingAutoConfiguration#characterEncodingFilter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.filter.CharacterEncodingFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HttpMessageConvertersAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.HttpMessageConverter' (OnClassCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on HttpMessageConvertersAutoConfiguration.NotReactiveWebApplicationCondition.ReactiveWebApplication did not find reactive web application classes (HttpMessageConvertersAutoConfiguration.NotReactiveWebApplicationCondition)
+
+   HttpMessageConvertersAutoConfiguration.StringHttpMessageConverterConfiguration#stringHttpMessageConvertersCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.converter.StringHttpMessageConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'tools.jackson.databind.json.JsonMapper' (OnClassCondition)
+
+   JacksonAutoConfiguration#jacksonJsonMapper matched:
+      - @ConditionalOnMissingBean (types: tools.jackson.databind.json.JsonMapper; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration#jsonMapperBuilder matched:
+      - @ConditionalOnMissingBean (types: tools.jackson.databind.json.JsonMapper$Builder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration.JsonProblemDetailsConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.ProblemDetail' (OnClassCondition)
+
+   JacksonHttpMessageConvertersConfiguration.JacksonJsonHttpMessageConverterConfiguration matched:
+      - @ConditionalOnClass found required class 'tools.jackson.databind.json.JsonMapper' (OnClassCondition)
+      - @ConditionalOnProperty (spring.http.converters.preferred-json-mapper=jackson) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: tools.jackson.databind.json.JsonMapper; SearchStrategy: all) found bean 'jacksonJsonMapper' (OnBeanCondition)
+
+   JacksonHttpMessageConvertersConfiguration.JacksonJsonHttpMessageConverterConfiguration#jacksonJsonHttpMessageConvertersCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.converter.json.JacksonJsonHttpMessageConverter ignored: org.springframework.hateoas.server.mvc.TypeConstrainedJacksonJsonHttpMessageConverter,org.springframework.data.rest.webmvc.alps.AlpsJacksonJsonHttpMessageConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JdbcClientAutoConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate; SearchStrategy: all) found a single bean 'namedParameterJdbcTemplate'; @ConditionalOnMissingBean (types: org.springframework.jdbc.core.simple.JdbcClient; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JdbcTemplateAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.core.JdbcTemplate' (OnClassCondition)
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   JdbcTemplateConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.jdbc.core.JdbcOperations; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#entityManagerFactory matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean,jakarta.persistence.EntityManagerFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#entityManagerFactoryBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.jpa.EntityManagerFactoryBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#jpaVendorAdapter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.JpaVendorAdapter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#transactionManager matched:
+      - @ConditionalOnMissingBean (types: org.springframework.transaction.TransactionManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration.JpaWebConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnBooleanProperty (spring.jpa.open-in-view=true) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.support.OpenEntityManagerInViewInterceptor,org.springframework.orm.jpa.support.OpenEntityManagerInViewFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration.PersistenceManagedTypesConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean,jakarta.persistence.EntityManagerFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration.PersistenceManagedTypesConfiguration#persistenceManagedTypes matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.persistenceunit.PersistenceManagedTypes; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JtaAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.transaction.Transaction' (OnClassCondition)
+      - @ConditionalOnBooleanProperty (spring.jta.enabled=true) matched (OnPropertyCondition)
+
+   LifecycleAutoConfiguration#defaultLifecycleProcessor matched:
+      - @ConditionalOnMissingBean (names: lifecycleProcessor; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   MultipartAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.multipart.support.StandardServletMultipartResolver', 'jakarta.servlet.MultipartConfigElement' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnBooleanProperty (spring.servlet.multipart.enabled=true) matched (OnPropertyCondition)
+
+   MultipartAutoConfiguration#multipartConfigElement matched:
+      - @ConditionalOnMissingBean (types: jakarta.servlet.MultipartConfigElement; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   MultipartAutoConfiguration#multipartResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.multipart.MultipartResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   NamedParameterJdbcTemplateConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: org.springframework.jdbc.core.JdbcTemplate; SearchStrategy: all) found a single bean 'jdbcTemplate'; @ConditionalOnMissingBean (types: org.springframework.jdbc.core.namedparam.NamedParameterJdbcOperations; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   PersistenceExceptionTranslationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.dao.annotation.PersistenceExceptionTranslationPostProcessor' (OnClassCondition)
+
+   PersistenceExceptionTranslationAutoConfiguration#persistenceExceptionTranslationPostProcessor matched:
+      - @ConditionalOnBooleanProperty (spring.persistence.exceptiontranslation.enabled=true) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.dao.annotation.PersistenceExceptionTranslationPostProcessor; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   PropertyPlaceholderAutoConfiguration#propertySourcesPlaceholderConfigurer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.context.support.PropertySourcesPlaceholderConfigurer; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   SecurityAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.security.authentication.DefaultAuthenticationEventPublisher' (OnClassCondition)
+
+   SecurityAutoConfiguration#authenticationEventPublisher matched:
+      - @ConditionalOnMissingBean (types: org.springframework.security.authentication.AuthenticationEventPublisher; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SecurityFilterAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.security.web.context.AbstractSecurityWebApplicationInitializer', 'org.springframework.security.config.http.SessionCreationPolicy' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   SecurityFilterAutoConfiguration#securityFilterChainRegistration matched:
+      - @ConditionalOnBean (names: springSecurityFilterChain; SearchStrategy: all) found bean 'springSecurityFilterChain' (OnBeanCondition)
+
+   ServletWebSecurityAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   ServletWebSecurityAutoConfiguration.EnableWebSecurityConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
+      - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ServletWebSecurityAutoConfiguration.PathPatternRequestMatcherBuilderConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.boot.webmvc.autoconfigure.DispatcherServletPath' (OnClassCondition)
+      - @ConditionalOnBean (types: org.springframework.boot.webmvc.autoconfigure.DispatcherServletPath; SearchStrategy: all) found bean 'dispatcherServletRegistration' (OnBeanCondition)
+
+   ServletWebSecurityAutoConfiguration.PathPatternRequestMatcherBuilderConfiguration#pathPatternRequestMatcherBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.security.web.servlet.util.matcher.PathPatternRequestMatcher$Builder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SslAutoConfiguration#sslBundleRegistry matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.ssl.SslBundleRegistry,org.springframework.boot.ssl.SslBundles; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutionAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor' (OnClassCondition)
+
+   TaskExecutorConfigurations.AsyncConfigurerConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.scheduling.annotation.AsyncConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTaskExecutorBuilderConfiguration#simpleAsyncTaskExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration matched:
+      - AnyNestedCondition 1 matched 1 did not; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ModelCondition @ConditionalOnProperty (spring.task.execution.mode=force) did not find property 'spring.task.execution.mode'; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ExecutorBeanCondition @ConditionalOnMissingBean (types: java.util.concurrent.Executor; SearchStrategy: all) did not find any beans (TaskExecutorConfigurations.OnExecutorCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutor matched:
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskExecutorConfigurations.ThreadPoolTaskExecutorBuilderConfiguration#threadPoolTaskExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.ThreadPoolTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskSchedulingAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.scheduling.concurrent.ThreadPoolTaskScheduler' (OnClassCondition)
+
+   TaskSchedulingConfigurations.SimpleAsyncTaskSchedulerBuilderConfiguration#simpleAsyncTaskSchedulerBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskSchedulingConfigurations.ThreadPoolTaskSchedulerBuilderConfiguration#threadPoolTaskSchedulerBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.ThreadPoolTaskSchedulerBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TomcatServletWebServerAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.ServletRequest', 'org.apache.catalina.startup.Tomcat', 'org.apache.coyote.UpgradeProtocol', 'org.springframework.boot.tomcat.servlet.TomcatServletWebServerFactory' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   TomcatServletWebServerAutoConfiguration#tomcatServletWebServerFactory matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.web.server.servlet.ServletWebServerFactory; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   TomcatWebServerConfiguration matched:
+      - @ConditionalOnWarDeployment the application is not deployed as a WAR file. (OnWarDeploymentCondition)
+
+   TomcatWebServerConfiguration.TomcatWebSocketConfiguration matched:
+      - @ConditionalOnClass found required class 'org.apache.tomcat.websocket.server.WsSci' (OnClassCondition)
+
+   TransactionAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.transaction.PlatformTransactionManager' (OnClassCondition)
+
+   TransactionAutoConfiguration.EnableTransactionManagementConfiguration matched:
+      - @ConditionalOnBean (types: org.springframework.transaction.TransactionManager; SearchStrategy: all) found bean 'transactionManager'; @ConditionalOnMissingBean (types: org.springframework.transaction.annotation.AbstractTransactionManagementConfiguration; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionAutoConfiguration.EnableTransactionManagementConfiguration.CglibAutoProxyConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=true) matched (OnPropertyCondition)
+
+   TransactionAutoConfiguration.TransactionTemplateConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: org.springframework.transaction.PlatformTransactionManager; SearchStrategy: all) found a single bean 'transactionManager' (OnBeanCondition)
+
+   TransactionAutoConfiguration.TransactionTemplateConfiguration#transactionTemplate matched:
+      - @ConditionalOnMissingBean (types: org.springframework.transaction.support.TransactionOperations; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionManagerCustomizationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.transaction.PlatformTransactionManager' (OnClassCondition)
+
+   TransactionManagerCustomizationAutoConfiguration#platformTransactionManagerCustomizers matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.transaction.autoconfigure.TransactionManagerCustomizers; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.servlet.DispatcherServlet', 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.config.annotation.WebMvcConfigurationSupport; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration#formContentFilter matched:
+      - @ConditionalOnBooleanProperty (spring.mvc.formcontent.filter.enabled=true) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.web.filter.FormContentFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#flashMapManager matched:
+      - @ConditionalOnMissingBean (names: flashMapManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#localeResolver matched:
+      - @ConditionalOnMissingBean (names: localeResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#viewNameTranslator matched:
+      - @ConditionalOnMissingBean (names: viewNameTranslator; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#defaultViewResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.InternalResourceViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#requestContextFilter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.context.request.RequestContextListener,org.springframework.web.filter.RequestContextFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#viewResolver matched:
+      - @ConditionalOnBean (types: org.springframework.web.servlet.ViewResolver; SearchStrategy: all) found beans 'defaultViewResolver', 'beanNameViewResolver', 'mvcViewResolver'; @ConditionalOnMissingBean (names: viewResolver types: org.springframework.web.servlet.view.ContentNegotiatingViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+
+Negative matches:
+-----------------
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration.JdkDynamicAutoProxyConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=false) did not find property 'spring.aop.proxy-target-class' (OnPropertyCondition)
+
+   AopAutoConfiguration.ClassProxyingConfiguration:
+      Did not match:
+         - @ConditionalOnMissingClass found unwanted class 'org.aspectj.weaver.Advice' (OnClassCondition)
+
+   DataJpaRepositoriesAutoConfiguration#entityManagerFactoryBootstrapExecutorCustomizer:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on DataJpaRepositoriesAutoConfiguration.BootstrapExecutorCondition.LazyBootstrapMode @ConditionalOnProperty (spring.data.jpa.repositories.bootstrap-mode=lazy) did not find property 'spring.data.jpa.repositories.bootstrap-mode'; NestedCondition on DataJpaRepositoriesAutoConfiguration.BootstrapExecutorCondition.DeferredBootstrapMode @ConditionalOnProperty (spring.data.jpa.repositories.bootstrap-mode=deferred) did not find property 'spring.data.jpa.repositories.bootstrap-mode' (DataJpaRepositoriesAutoConfiguration.BootstrapExecutorCondition)
+
+   DataRepositoryMetricsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean did not find required type 'io.micrometer.core.instrument.MeterRegistry' (OnBeanCondition)
+
+   DataSourceAutoConfiguration.EmbeddedDatabaseConfiguration:
+      Did not match:
+         - EmbeddedDataSource spring.datasource.url is set (DataSourceAutoConfiguration.EmbeddedDatabaseCondition)
+
+   DataSourceCheckpointRestoreConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.crac.Resource' (OnClassCondition)
+
+   DataSourceConfiguration.Dbcp2:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.commons.dbcp2.BasicDataSource' (OnClassCondition)
+
+   DataSourceConfiguration.Generic:
+      Did not match:
+         - @ConditionalOnProperty (spring.datasource.type) did not find property 'spring.datasource.type' (OnPropertyCondition)
+
+   DataSourceConfiguration.OracleUcp:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'oracle.ucp.jdbc.PoolDataSourceImpl', 'oracle.jdbc.OracleConnection' (OnClassCondition)
+
+   DataSourceConfiguration.Tomcat:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.tomcat.jdbc.pool.DataSource' (OnClassCondition)
+
+   DataSourceHealthContributorAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.health.autoconfigure.contributor.ConditionalOnEnabledHealthIndicator' (OnClassCondition)
+
+   DataSourceJmxConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.jmx.enabled=true) did not find property 'spring.jmx.enabled' (OnPropertyCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.CommonsDbcp2PoolDataSourceMetadataProviderConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.commons.dbcp2.BasicDataSource' (OnClassCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.OracleUcpPoolDataSourceMetadataProviderConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'oracle.ucp.jdbc.PoolDataSource', 'oracle.jdbc.OracleConnection' (OnClassCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.TomcatDataSourcePoolMetadataProviderConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.tomcat.jdbc.pool.DataSource' (OnClassCondition)
+
+   DataSourcePoolMetricsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.micrometer.core.instrument.MeterRegistry' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfiguration.JdbcTransactionManagerConfiguration#transactionManager:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.transaction.TransactionManager; SearchStrategy: all) found beans of type 'org.springframework.transaction.TransactionManager' transactionManager (OnBeanCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletConfiguration#multipartResolver:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.web.multipart.MultipartResolver; SearchStrategy: all) did not find any beans of type org.springframework.web.multipart.MultipartResolver (OnBeanCondition)
+
+   GsonHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.google.gson.Gson' (OnClassCondition)
+
+   HibernateMetricsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.micrometer.core.instrument.MeterRegistry' (OnClassCondition)
+
+   Jackson2HttpMessageConvertersConfiguration.MappingJackson2HttpMessageConverterConfiguration:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on Jackson2HttpMessageConvertersConfiguration.PreferJackson2OrJacksonUnavailableCondition.JacksonUnavailable @ConditionalOnMissingBean (types: org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration$JacksonJsonHttpMessageConvertersCustomizer; SearchStrategy: all) found beans of type 'org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration$JacksonJsonHttpMessageConvertersCustomizer' jacksonJsonHttpMessageConvertersCustomizer; NestedCondition on Jackson2HttpMessageConvertersConfiguration.PreferJackson2OrJacksonUnavailableCondition.Jackson2Preferred @ConditionalOnProperty (spring.http.converters.preferred-json-mapper=jackson2) did not find property 'spring.http.converters.preferred-json-mapper' (Jackson2HttpMessageConvertersConfiguration.PreferJackson2OrJacksonUnavailableCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'com.fasterxml.jackson.databind.ObjectMapper' (OnClassCondition)
+
+   Jackson2HttpMessageConvertersConfiguration.MappingJackson2XmlHttpMessageConverterConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.fasterxml.jackson.dataformat.xml.XmlMapper' (OnClassCondition)
+
+   JacksonAutoConfiguration.CborConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'tools.jackson.dataformat.cbor.CBORMapper' (OnClassCondition)
+
+   JacksonAutoConfiguration.XmlConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'tools.jackson.dataformat.xml.XmlMapper' (OnClassCondition)
+
+   JacksonHttpMessageConvertersConfiguration.JacksonXmlHttpMessageConverterConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'tools.jackson.dataformat.xml.XmlMapper' (OnClassCondition)
+
+   JmxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.jmx.enabled=true) did not find property 'spring.jmx.enabled' (OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.jmx.export.MBeanExporter' (OnClassCondition)
+
+   JndiDataSourceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (spring.datasource.jndi-name) did not find property 'spring.datasource.jndi-name' (OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseType' (OnClassCondition)
+
+   JndiJtaConfiguration:
+      Did not match:
+         - @ConditionalOnJndi JNDI environment is not available (OnJndiCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.transaction.jta.JtaTransactionManager' (OnClassCondition)
+
+   JsonbHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.json.bind.Jsonb' (OnClassCondition)
+
+   KotlinSerializationHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'kotlinx.serialization.Serializable', 'kotlinx.serialization.json.Json' (OnClassCondition)
+
+   ManagementWebSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.endpoint.web.WebEndpointAutoConfiguration' (OnClassCondition)
+
+   MessageSourceAutoConfiguration:
+      Did not match:
+         - ResourceBundle did not find bundle with basename messages (MessageSourceAutoConfiguration.ResourceBundleCondition)
+
+   ProjectInfoAutoConfiguration#buildProperties:
+      Did not match:
+         - @ConditionalOnResource did not find resource '${spring.info.build.location:classpath:META-INF/build-info.properties}' (OnResourceCondition)
+
+   ProjectInfoAutoConfiguration#gitProperties:
+      Did not match:
+         - GitResource did not find git info at classpath:git.properties (ProjectInfoAutoConfiguration.GitResourceAvailableCondition)
+
+   RSocketSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.rsocket.server.RSocketServerCustomizer' (OnClassCondition)
+
+   ReactiveManagementWebSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.endpoint.web.WebEndpointAutoConfiguration' (OnClassCondition)
+
+   ReactiveUserDetailsServiceAutoConfiguration:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on ReactiveUserDetailsServiceAutoConfiguration.RSocketEnabledOrReactiveWebApplication.ReactiveWebApplicationCondition did not find reactive web application classes; NestedCondition on ReactiveUserDetailsServiceAutoConfiguration.RSocketEnabledOrReactiveWebApplication.RSocketSecurityEnabledCondition @ConditionalOnBean (types: org.springframework.messaging.rsocket.annotation.support.RSocketMessageHandler; SearchStrategy: all) did not find any beans of type org.springframework.messaging.rsocket.annotation.support.RSocketMessageHandler (ReactiveUserDetailsServiceAutoConfiguration.RSocketEnabledOrReactiveWebApplication)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.security.authentication.ReactiveAuthenticationManager' (OnClassCondition)
+         - AnyNestedCondition 1 matched 2 did not; NestedCondition on MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured.PasswordConfigured @ConditionalOnProperty (spring.security.user.password) did not find property 'spring.security.user.password'; NestedCondition on MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured.NameConfigured @ConditionalOnProperty (spring.security.user.name) did not find property 'spring.security.user.name'; NestedCondition on MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured.MissingAlternative @ConditionalOnMissingClass did not find unwanted classes 'org.springframework.security.oauth2.client.registration.ClientRegistrationRepository', 'org.springframework.security.oauth2.server.resource.introspection.OpaqueTokenIntrospector', 'org.springframework.security.saml2.provider.service.registration.RelyingPartyRegistrationRepository' (MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured)
+
+   ReactiveWebSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Flux' (OnClassCondition)
+
+   SecurityAutoConfiguration.SecurityDataConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.data.repository.query.SecurityEvaluationContextExtension' (OnClassCondition)
+
+   ServletHttpExchangesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean did not find required type 'org.springframework.boot.actuate.web.exchanges.HttpExchangeRepository' (OnBeanCondition)
+
+   ServletManagementContextAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.endpoint.web.WebEndpointProperties' (OnClassCondition)
+
+   ServletMappingsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.endpoint.condition.ConditionalOnAvailableEndpoint' (OnClassCondition)
+
+   ServletWebSecurityAutoConfiguration.SecurityFilterChainConfiguration:
+      Did not match:
+         - AllNestedConditions 1 matched 1 did not; NestedCondition on DefaultWebSecurityCondition.Beans @ConditionalOnMissingBean (types: org.springframework.security.web.SecurityFilterChain; SearchStrategy: all) found beans of type 'org.springframework.security.web.SecurityFilterChain' securityFilterChain; NestedCondition on DefaultWebSecurityCondition.Classes @ConditionalOnClass found required classes 'org.springframework.security.web.SecurityFilterChain', 'org.springframework.security.config.annotation.web.builders.HttpSecurity' (DefaultWebSecurityCondition)
+
+   ServletWebServerConfiguration#forwardedHeaderFilter:
+      Did not match:
+         - @ConditionalOnProperty (server.forward-headers-strategy=framework) did not find property 'server.forward-headers-strategy' (OnPropertyCondition)
+
+   SpringApplicationAdminJmxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.application.admin.enabled=true) did not find property 'spring.application.admin.enabled' (OnPropertyCondition)
+
+   TaskExecutorConfigurations.AsyncConfigurerWrapperConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.scheduling.annotation.AsyncConfigurer; SearchStrategy: all) did not find any beans of type org.springframework.scheduling.annotation.AsyncConfigurer (OnBeanCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTaskExecutorBuilderConfiguration#simpleAsyncTaskExecutorBuilderVirtualThreads:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder; SearchStrategy: all) found beans of type 'org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder' simpleAsyncTaskExecutorBuilder (OnBeanCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutorVirtualThreads:
+      Did not match:
+         - @ConditionalOnThreading did not find VIRTUAL (OnThreadingCondition)
+
+   TaskSchedulingAutoConfiguration#scheduledBeanLazyInitializationExcludeFilter:
+      Did not match:
+         - @ConditionalOnBean (names: org.springframework.scheduling.config.internalScheduledAnnotationProcessor; SearchStrategy: all) did not find any beans named org.springframework.scheduling.config.internalScheduledAnnotationProcessor (OnBeanCondition)
+
+   TaskSchedulingConfigurations.SimpleAsyncTaskSchedulerBuilderConfiguration#simpleAsyncTaskSchedulerBuilderVirtualThreads:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder; SearchStrategy: all) found beans of type 'org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder' simpleAsyncTaskSchedulerBuilder (OnBeanCondition)
+
+   TaskSchedulingConfigurations.TaskSchedulerConfiguration:
+      Did not match:
+         - @ConditionalOnBean (names: org.springframework.scheduling.config.internalScheduledAnnotationProcessor; SearchStrategy: all) did not find any beans named org.springframework.scheduling.config.internalScheduledAnnotationProcessor (OnBeanCondition)
+
+   TomcatMetricsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.micrometer.core.instrument.binder.tomcat.TomcatMetrics' (OnClassCondition)
+
+   TomcatReactiveManagementContextAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.web.server.ManagementContextFactory' (OnClassCondition)
+
+   TomcatReactiveWebServerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnWebApplication did not find reactive web application classes (OnWebApplicationCondition)
+
+   TomcatServletManagementContextAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.web.server.ManagementContextFactory' (OnClassCondition)
+
+   TomcatServletWebServerAutoConfiguration#tomcatForwardedHeaderFilterCustomizer:
+      Did not match:
+         - @ConditionalOnProperty (server.forward-headers-strategy=framework) did not find property 'server.forward-headers-strategy' (OnPropertyCondition)
+
+   TomcatWebServerConfiguration#tomcatVirtualThreadsProtocolHandlerCustomizer:
+      Did not match:
+         - @ConditionalOnThreading did not find VIRTUAL (OnThreadingCondition)
+
+   TransactionAutoConfiguration#transactionalOperator:
+      Did not match:
+         - @ConditionalOnSingleCandidate (types: org.springframework.transaction.ReactiveTransactionManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionAutoConfiguration.AspectJTransactionManagementConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.transaction.aspectj.AbstractTransactionAspect; SearchStrategy: all) did not find any beans of type org.springframework.transaction.aspectj.AbstractTransactionAspect (OnBeanCondition)
+
+   TransactionAutoConfiguration.EnableTransactionManagementConfiguration.JdkDynamicAutoProxyConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=false) did not find property 'spring.aop.proxy-target-class' (OnPropertyCondition)
+
+   UserDetailsServiceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.security.authentication.AuthenticationManager,org.springframework.security.authentication.AuthenticationProvider,org.springframework.security.core.userdetails.UserDetailsService,org.springframework.security.authentication.AuthenticationManagerResolver,org.springframework.security.oauth2.jwt.JwtDecoder; SearchStrategy: all) found beans of type 'org.springframework.security.authentication.AuthenticationManager' authenticationManager and found beans of type 'org.springframework.security.core.userdetails.UserDetailsService' jwtUserDetailsService and found beans of type 'org.springframework.security.authentication.AuthenticationProvider' authenticationProvider (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.security.authentication.AuthenticationManager' (OnClassCondition)
+         - found 'session' scope (OnWebApplicationCondition)
+         - AnyNestedCondition 1 matched 2 did not; NestedCondition on MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured.PasswordConfigured @ConditionalOnProperty (spring.security.user.password) did not find property 'spring.security.user.password'; NestedCondition on MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured.NameConfigured @ConditionalOnProperty (spring.security.user.name) did not find property 'spring.security.user.name'; NestedCondition on MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured.MissingAlternative @ConditionalOnMissingClass did not find unwanted classes 'org.springframework.security.oauth2.client.registration.ClientRegistrationRepository', 'org.springframework.security.oauth2.server.resource.introspection.OpaqueTokenIntrospector', 'org.springframework.security.saml2.provider.service.registration.RelyingPartyRegistrationRepository' (MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured)
+
+   WebMvcAutoConfiguration#hiddenHttpMethodFilter:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.mvc.hiddenmethod.filter.enabled=true) did not find property 'spring.mvc.hiddenmethod.filter.enabled' (OnPropertyCondition)
+
+   WebMvcAutoConfiguration.ProblemDetailsErrorHandlingConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.mvc.problemdetails.enabled=true) did not find property 'spring.mvc.problemdetails.enabled' (OnPropertyCondition)
+
+   WebMvcAutoConfiguration.ResourceChainCustomizerConfiguration:
+      Did not match:
+         - @ConditionalOnEnabledResourceChain did not find class org.webjars.WebJarVersionLocator (OnEnabledResourceChainCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#beanNameViewResolver:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.BeanNameViewResolver; SearchStrategy: all) found beans of type 'org.springframework.web.servlet.view.BeanNameViewResolver' beanNameViewResolver (OnBeanCondition)
+
+   WebMvcHealthEndpointExtensionAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.health.actuate.endpoint.HealthEndpoint' (OnClassCondition)
+
+   WebMvcMappingsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.endpoint.condition.ConditionalOnAvailableEndpoint' (OnClassCondition)
+
+   WebMvcObservationAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.micrometer.observation.autoconfigure.ObservationProperties' (OnClassCondition)
+
+   XADataSourceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.boot.jdbc.XADataSourceWrapper; SearchStrategy: all) did not find any beans of type org.springframework.boot.jdbc.XADataSourceWrapper (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'jakarta.transaction.TransactionManager', 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseType' (OnClassCondition)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration
+
+    org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration
+
+    org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration
+
+    org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration
+
+    org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration
+
+    org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration
+
+
+
+2026-04-06T16:14:50.008+05:30  INFO 12640 --- [airline] [           main] com.airline.AirlineApplication           : Started AirlineApplication in 11.488 seconds (process running for 11.98)
+2026-04-06T16:14:50.010+05:30 DEBUG 12640 --- [airline] [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state LivenessState changed to CORRECT
+2026-04-06T16:14:50.117+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : select count(*) from flight_entity fe1_0
+2026-04-06T16:14:50.159+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : select b1_0.id,b1_0.created_at,b1_0.flight_id,b1_0.status,b1_0.user_id from booking b1_0
+2026-04-06T16:14:50.180+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : select se1_0.id,se1_0.flight_id,se1_0.lock_time,se1_0.seat_number,se1_0.status from seat_entity se1_0
+2026-04-06T16:14:50.186+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : select fe1_0.id,fe1_0.airline,fe1_0.arrival_time,fe1_0.departure_time,fe1_0.destination,fe1_0.flight_number,fe1_0.price,fe1_0.source,fe1_0.total_seats from flight_entity fe1_0
+2026-04-06T16:14:50.225+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.246+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.251+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.255+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.258+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.263+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.266+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.271+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.275+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.278+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.283+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.286+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.289+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.292+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.295+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:14:50.316+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.322+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.332+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.336+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.339+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.342+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.346+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.349+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.353+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.358+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.361+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.366+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.368+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.371+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.373+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.377+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.380+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.383+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.388+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.392+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.394+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.398+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.401+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.405+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.408+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.410+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.414+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.417+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.420+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.422+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.425+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.427+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.431+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.435+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.440+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.445+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.448+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.453+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.456+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.460+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.465+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.468+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.473+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.477+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.483+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.490+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.496+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.502+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.509+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.513+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.516+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.520+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.522+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.525+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.529+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.532+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.535+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.540+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.543+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.548+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.551+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.557+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.561+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.565+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.568+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.571+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.576+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.579+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.583+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.587+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.590+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.594+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.598+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.601+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.603+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.606+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.609+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.612+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.615+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.616+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.618+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.620+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.623+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.625+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.626+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.629+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.630+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.632+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.634+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.637+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.639+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.642+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.644+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.646+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.649+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.652+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.655+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.657+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.661+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.663+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.666+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.668+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.671+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.672+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.674+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.676+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.679+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.682+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.686+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.689+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.692+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.696+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.699+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.704+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.708+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.711+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.713+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.717+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.719+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.722+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.725+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.728+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.731+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.733+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.735+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.737+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.741+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.746+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.751+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.755+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.758+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.760+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.764+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.767+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.772+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.776+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.780+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.784+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.793+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.796+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.800+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.803+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.807+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.810+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.813+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.816+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.819+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.823+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.825+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.827+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.829+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.831+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.833+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.836+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.839+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.842+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.845+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.850+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.853+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.856+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.859+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.862+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.867+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.870+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.873+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.875+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.877+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.879+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.883+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.885+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.888+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.891+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.896+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.900+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.904+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.907+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.911+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.915+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.919+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.922+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.927+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.931+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.936+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.939+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.945+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.949+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.956+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.960+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.964+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.969+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.972+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.976+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.983+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:50.990+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.002+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.007+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.010+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.013+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.017+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.020+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.022+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.025+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.028+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.031+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.034+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.036+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.038+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.040+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.043+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.045+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.048+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.050+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.052+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.055+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.057+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.059+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.061+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.064+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.067+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.069+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.070+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.072+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.074+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.076+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.078+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.081+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.083+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.085+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.088+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.091+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.094+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.096+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.098+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.101+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.103+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.106+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.108+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.111+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.113+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.117+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.118+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.121+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.122+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.124+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.126+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.128+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.129+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.130+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.132+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.133+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.134+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.136+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.138+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.139+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.140+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.142+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.144+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.147+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.150+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.152+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.155+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.157+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.160+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.164+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.167+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.169+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.171+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.173+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.175+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.176+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.178+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.180+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.183+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.184+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.186+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.191+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.194+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.198+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.199+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.201+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.202+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.204+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.205+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.208+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.209+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.211+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.212+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.213+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.215+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.216+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.219+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.221+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.224+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.226+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.228+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.229+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.230+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.232+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.233+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.235+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.237+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.238+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.239+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.240+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.242+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.244+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.245+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.246+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.248+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.250+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.251+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.253+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.254+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.256+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.259+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.260+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.261+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.263+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.264+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.266+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.268+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.271+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.274+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.276+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.277+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.278+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.279+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.281+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.282+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.284+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.286+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.287+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.288+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.291+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.292+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.293+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.295+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.297+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.301+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.303+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.305+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.307+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.308+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.310+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.312+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.314+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.315+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.317+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.319+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.320+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.322+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.323+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.325+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.327+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.329+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.331+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.333+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.335+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.336+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.337+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.338+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.340+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.342+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.344+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.345+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.348+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.351+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.353+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.355+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.359+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.363+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.366+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.367+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.370+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.371+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.373+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.375+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.377+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.378+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.379+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.382+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.384+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.386+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.388+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.391+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.393+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.395+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.398+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.398+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.399+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.402+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.403+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.405+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.405+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.406+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.407+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.408+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.409+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.410+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.411+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.413+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.415+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.416+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.417+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.418+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.419+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.420+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.421+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.423+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.424+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.426+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.428+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.429+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.432+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.433+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.436+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.437+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.439+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.442+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.444+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.447+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.449+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.451+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.452+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.453+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.455+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.456+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.457+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.458+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.459+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.460+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.463+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.464+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.465+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.466+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.467+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.468+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.469+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.471+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.472+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.473+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.474+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.475+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.476+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.478+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.481+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.482+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.485+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.487+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:14:51.488+05:30 DEBUG 12640 --- [airline] [           main] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+? Seeded 15 flights with 450 seats.
+2026-04-06T16:14:51.510+05:30  INFO 12640 --- [airline] [           main] com.airline.AirlineApplication           : Active Spring profiles: []
+2026-04-06T16:14:51.511+05:30  INFO 12640 --- [airline] [           main] com.airline.AirlineApplication           : Configured datasource URL: jdbc:mysql://localhost:3306/airline_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+2026-04-06T16:14:51.511+05:30  INFO 12640 --- [airline] [           main] com.airline.AirlineApplication           : Database connection successful: jdbc:mysql://localhost:3306/airline_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+2026-04-06T16:14:51.513+05:30 DEBUG 12640 --- [airline] [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state ReadinessState changed to ACCEPTING_TRAFFIC
+2026-04-06T16:15:52.124+05:30  INFO 12640 --- [airline] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-06T16:15:52.126+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-04-06T16:15:52.126+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-04-06T16:15:52.129+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@2a64c8c3
+2026-04-06T16:15:52.130+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@f0c6326
+2026-04-06T16:15:52.131+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-04-06T16:15:52.131+05:30  INFO 12640 --- [airline] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-04-06T16:15:52.158+05:30  WARN 12640 --- [airline] [nio-8080-exec-1] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/flights/search' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-04-06T16:15:52.182+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/flights/search?source=DEL&destination=BOM", parameters={masked}
+2026-04-06T16:15:52.184+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.airline.Controller.FlightController#searchFlights(String, String, String)
+2026-04-06T16:15:52.300+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : select fe1_0.id,fe1_0.airline,fe1_0.arrival_time,fe1_0.departure_time,fe1_0.destination,fe1_0.flight_number,fe1_0.price,fe1_0.source,fe1_0.total_seats from flight_entity fe1_0 where fe1_0.source=? and upper(fe1_0.destination)=upper(?) and fe1_0.departure_time between ? and ?
+2026-04-06T16:15:52.378+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.web.client.RestTemplate              : HTTP GET http://api.aviationstack.com/v1/flights?access_key=362b5df35217537b0f5f2ffb6fbf35dc&dep_iata=DEL&arr_iata=BOM
+2026-04-06T16:15:52.390+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.web.client.RestTemplate              : Accept=[text/plain, application/json, application/*+json, */*]
+2026-04-06T16:15:53.655+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.web.client.RestTemplate              : Response 200 OK
+2026-04-06T16:15:53.655+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.web.client.RestTemplate              : Reading to [java.lang.String] as "application/json"
+2026-04-06T16:15:54.551+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:15:54.551+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : select se1_0.id,se1_0.flight_id,se1_0.lock_time,se1_0.seat_number,se1_0.status from seat_entity se1_0 where se1_0.flight_id=?
+2026-04-06T16:15:54.561+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.562+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.563+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.565+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.565+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.566+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.566+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.567+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.567+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.568+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.568+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.569+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.569+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.570+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.571+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.571+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.572+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.572+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.574+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:15:54.577+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : select se1_0.id,se1_0.flight_id,se1_0.lock_time,se1_0.seat_number,se1_0.status from seat_entity se1_0 where se1_0.flight_id=?
+2026-04-06T16:15:54.580+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.581+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.582+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.583+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.583+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.584+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.585+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.585+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.586+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.586+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.587+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.587+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.588+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.588+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.589+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.589+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.589+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.591+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.593+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:15:54.595+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : select se1_0.id,se1_0.flight_id,se1_0.lock_time,se1_0.seat_number,se1_0.status from seat_entity se1_0 where se1_0.flight_id=?
+2026-04-06T16:15:54.595+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.595+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.600+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.601+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.601+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.601+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.601+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.601+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.601+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.601+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.601+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.601+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.601+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.601+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.611+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.612+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.612+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.615+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.617+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:15:54.619+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : select se1_0.id,se1_0.flight_id,se1_0.lock_time,se1_0.seat_number,se1_0.status from seat_entity se1_0 where se1_0.flight_id=?
+2026-04-06T16:15:54.625+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.626+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.629+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.630+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.631+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.633+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.634+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.634+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.637+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.637+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.637+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.637+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.637+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.637+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.645+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.646+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.648+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.649+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.652+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into flight_entity (airline,arrival_time,departure_time,destination,flight_number,price,source,total_seats) values (?,?,?,?,?,?,?,?)
+2026-04-06T16:15:54.657+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : select se1_0.id,se1_0.flight_id,se1_0.lock_time,se1_0.seat_number,se1_0.status from seat_entity se1_0 where se1_0.flight_id=?
+2026-04-06T16:15:54.658+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.659+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.660+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.661+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.664+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.665+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.666+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.668+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.668+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.669+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.671+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.671+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.672+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.672+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.674+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.674+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.675+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.676+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] org.hibernate.SQL                        : insert into seat_entity (flight_id,lock_time,seat_number,status) values (?,?,?,?)
+2026-04-06T16:15:54.683+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-04-06T16:15:54.683+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[FlightEntity(id=16, flightNumber=AI2437, airline=Air India, source=DEL, destination=BOM, departureT (truncated)...]
+2026-04-06T16:15:54.744+05:30 DEBUG 12640 --- [airline] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
